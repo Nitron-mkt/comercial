@@ -32,15 +32,18 @@
       "informado_em": "2026-12-03"
     },
     {
-      "codparc": 28,
-      "nome": "Issam (grupo Issam & Atef)",
-      "motivo": "Rua dos Prazeres, 163, Catumbi: so um galpao; nao e PDV",
-      "informado_em": "2026-12-03"
-    },
-    {
       "codparc": 60788,
       "nome": "Atef Distribuidora (grupo Issam & Atef)",
       "motivo": "Rua dos Prazeres, 133 e 137, Catumbi: galpao/distribuidora, nao e PDV",
+      "informado_em": "2026-12-03"
+    }
+  ],
+  "enderecos_corrigidos": [
+    {
+      "codparc": 28,
+      "nome": "Issam",
+      "pdv": "Av. Vautier, 468, Pari, Sao Paulo - SP, 03032-000",
+      "nao_usar": "Rua dos Prazeres, 163, Catumbi (galpao)",
       "informado_em": "2026-12-03"
     }
   ]
