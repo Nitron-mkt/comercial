@@ -30,6 +30,12 @@
       "nome": "German Utilidades (Campineira · Belenzinho)",
       "motivo": "Rua Joaquim Carlos, 419: so um galpao, sem atendimento; provavel deposito da rede Campineira. A loja e a filial da Rua Conselheiro Dantas, 37",
       "informado_em": "2026-12-03"
+    },
+    {
+      "codparc": 28,
+      "nome": "Issam (grupo Issam & Atef)",
+      "motivo": "Rua dos Prazeres, 163, Catumbi: so um galpao; nao e PDV",
+      "informado_em": "2026-12-03"
     }
   ]
 }
