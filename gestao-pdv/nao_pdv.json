@@ -1,9 +1,35 @@
 {
   "descricao": "Clientes que NAO sao PDV (lojas abertas ao publico). Nao incluir em rotas de visita.",
   "clientes": [
-    {"codparc": 124934, "nome": "Comercial Lumi Cosmeticos", "motivo": "E-commerce (Rua Major Benjamin Franco, 118, Aruja); CNPJ baixado", "informado_em": "2026-11-26"},
-    {"codparc": 210691, "nome": "Sigsat Global Market", "motivo": "Novo CNPJ da Lumi, mesmo endereco; e-commerce", "informado_em": "2026-11-26"},
-    {"codparc": 110877, "nome": "Almeida Variedades (Guarulhos)", "motivo": "No endereco so ha uma casa; provavel e-commerce", "informado_em": "2026-12-01"},
-    {"codparc": 168300, "nome": "EARG Store (Guarulhos)", "motivo": "No endereco so ha uma casa; nao e PDV", "informado_em": "2026-12-01"}
+    {
+      "codparc": 124934,
+      "nome": "Comercial Lumi Cosmeticos",
+      "motivo": "E-commerce (Rua Major Benjamin Franco, 118, Aruja); CNPJ baixado",
+      "informado_em": "2026-11-26"
+    },
+    {
+      "codparc": 210691,
+      "nome": "Sigsat Global Market",
+      "motivo": "Novo CNPJ da Lumi, mesmo endereco; e-commerce",
+      "informado_em": "2026-11-26"
+    },
+    {
+      "codparc": 110877,
+      "nome": "Almeida Variedades (Guarulhos)",
+      "motivo": "No endereco so ha uma casa; provavel e-commerce",
+      "informado_em": "2026-12-01"
+    },
+    {
+      "codparc": 168300,
+      "nome": "EARG Store (Guarulhos)",
+      "motivo": "No endereco so ha uma casa; nao e PDV",
+      "informado_em": "2026-12-01"
+    },
+    {
+      "codparc": 8366,
+      "nome": "German Utilidades (Campineira · Belenzinho)",
+      "motivo": "Rua Joaquim Carlos, 419: so um galpao, sem atendimento; provavel deposito da rede Campineira. A loja e a filial da Rua Conselheiro Dantas, 37",
+      "informado_em": "2026-12-03"
+    }
   ]
 }
