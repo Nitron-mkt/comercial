@@ -36,6 +36,12 @@
       "nome": "Atef Distribuidora (grupo Issam & Atef)",
       "motivo": "Rua dos Prazeres, 133 e 137, Catumbi: galpao/distribuidora, nao e PDV",
       "informado_em": "2026-12-03"
+    },
+    {
+      "codparc": 153605,
+      "nome": "Nero Plasticos",
+      "motivo": "Nao e loja, e deposito (informado pela Carla)",
+      "informado_em": "2026-12-04"
     }
   ],
   "enderecos_corrigidos": [
