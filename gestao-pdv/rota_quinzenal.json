@@ -1,26 +1,32 @@
 {
- "descricao": "Rota quinzenal de visitas PDV (Carla). Ciclo de 14 dias, so terca a quinta (sexta fora). Saida de Aruja 8h45, volta ~17h30, almoco 1h, max. 5 lojas/dia. Grandes clientes de Carlinhos/Diego, Edson/Vitor e Milton + Juju, CND 27, Issam e Campineira. Atos Armarinhos as 10h (com o Diego) na terca da semana 1; no 1o ciclo fica na sexta 11/12. Ferias da Carla: 24/12 a 11/01.",
+ "descricao": "Rota quinzenal de visitas PDV (Carla). Ciclo de 14 dias, so terca a quinta (sexta fora). Saida de Aruja 8h45, volta ~17h30, almoco 1h, max. 5 lojas/dia. Grandes clientes de Carlinhos/Diego, Edson/Vitor e Milton + Juju, CND 27, Issam e Campineira. Atos Armarinhos na terca da semana 1; no 1o ciclo fica na sexta 11/12 as 10h com o Diego. Ferias da Carla: 24/12 a 11/01.",
  "atualizado_em": "2026-12-07",
  "dias": [
   {
    "dia": "Terça semana 1",
-   "nome": "Terça (semana 1) · Zona Leste · Artur Alvim, Itaquera, São Miguel e Vila Matilde",
-   "volta_prevista": "17:25",
+   "nome": "Terça (semana 1) · Zona Leste · Guarulhos (Pimentas), Itaquá, Artur Alvim, São Miguel e Vila Matilde",
+   "volta_prevista": "17:20",
    "datas": [
-    "2026-12-08 (sem a Atos; Atos fica na sexta 11/12 às 10h)",
+    "2026-12-08 (sem a Atos: Mensore, Lojão VM, Filhos do Rei, JL Itaquera e Vinicius; Atos fica na sexta 11/12 às 10h)",
     "2026-12-22",
     "2027-01-19",
     "2027-02-02"
    ],
    "paradas": [
     {
-     "loja": "Atos Armarinhos (Goya)",
-     "inicio": "10:00",
-     "fim": "10:50"
+     "loja": "Vinicius Kato Tatemoto",
+     "codparc": 168309,
+     "representante": "Carlinhos/Diego",
+     "endereco": "Rua Manuel Lemes da Silva, Jardim das Oliveiras, São Paulo - SP, 08122-140",
+     "inicio": "09:45",
+     "fim": "10:30"
     },
     {
-     "loja": "Lojão 2 Irmãos Vila Matilde",
-     "inicio": "11:10",
+     "loja": "Filhos do Rei Variedades",
+     "codparc": 2486,
+     "representante": "Carlinhos/Diego",
+     "endereco": "Rua Sao Teodoro, 642, Vila Carmosina, São Paulo - SP, 08290-005",
+     "inicio": "11:15",
      "fim": "12:00"
     },
     {
@@ -29,26 +35,36 @@
      "fim": "13:00"
     },
     {
-     "loja": "Filhos do Rei Variedades",
-     "inicio": "13:30",
-     "fim": "14:20"
+     "loja": "Atos Armarinhos (Goya)",
+     "codparc": 117373,
+     "representante": "Carlinhos/Diego",
+     "endereco": "Rua Dr Campos Moura, 238, Parque Artur Alvim, São Paulo - SP, 03568-010",
+     "inicio": "13:15",
+     "fim": "14:00"
     },
     {
-     "loja": "JL Itaquera (Lojão do Real)",
-     "inicio": "14:35",
-     "fim": "15:25"
+     "loja": "Lojão 2 Irmãos Vila Matilde",
+     "codparc": 7979,
+     "representante": "Edson/Vitor",
+     "endereco": "Rua Visconde do Uruguai, Vila Matilde, São Paulo - SP, 03518-010",
+     "inicio": "14:20",
+     "fim": "15:05"
     },
     {
-     "loja": "Vinicius Kato Tatemoto",
-     "inicio": "16:05",
+     "loja": "Perfumaria Mensore (Guarulhos)",
+     "codparc": 7596,
+     "representante": "Edson/Vitor",
+     "endereco": "Av. Presidente Juscelino K. de Oliveira, 4078, Jardim Albertina, Guarulhos - SP, 07252-000",
+     "inicio": "16:10",
      "fim": "16:55"
     }
-   ]
+   ],
+   "obs": "Atos Armarinhos com hora livre nas próximas quinzenas (só 11/12 é fixo às 10h com o Diego)."
   },
   {
    "dia": "Quarta semana 1",
-   "nome": "Quarta (semana 1) · Zona Sul · Ipiranga, Santo Amaro e Campo Limpo",
-   "volta_prevista": "17:40",
+   "nome": "Quarta (semana 1) · Zona Sul · Ipiranga, Jabaquara e Santo Amaro",
+   "volta_prevista": "17:25",
    "datas": [
     "2026-12-09",
     "(23/12 trocado pelo dia C, por causa das férias)",
@@ -58,11 +74,17 @@
    "paradas": [
     {
      "loja": "Perfumaria Goya Ipiranga",
+     "codparc": 66186,
+     "representante": "Carlinhos/Diego",
+     "endereco": "Rua Silva Bueno, 2039, Ipiranga, São Paulo - SP, 04208-052",
      "inicio": "10:05",
      "fim": "10:55"
     },
     {
      "loja": "Utilfácil Presentes (Santo Amaro)",
+     "codparc": 63758,
+     "representante": "Edson/Vitor",
+     "endereco": "Rua Barão de Duprat, 52, Santo Amaro, São Paulo - SP, 04743-060",
      "inicio": "11:45",
      "fim": "12:35"
     },
@@ -73,19 +95,25 @@
     },
     {
      "loja": "Sora Perfumaria (Goya · Santo Amaro)",
+     "codparc": 67767,
+     "representante": "Carlinhos/Diego",
+     "endereco": "Rua Barão do Rio Branco, 278, Santo Amaro, São Paulo - SP, 04753-000",
      "inicio": "13:45",
      "fim": "14:35"
     },
     {
-     "loja": "Perfumaria Goya Campo Limpo",
-     "inicio": "15:00",
-     "fim": "15:50"
+     "loja": "Lojas Mel Jabaquara",
+     "codparc": 62552,
+     "representante": "Milton (key account Lojas Mel)",
+     "endereco": "Avenida Jabaquara, 798, Mirandópolis, São Paulo - SP, 04046-100",
+     "inicio": "15:10",
+     "fim": "16:00"
     }
    ]
   },
   {
    "dia": "Quinta semana 1",
-   "nome": "Quinta (semana 1) · Pari, Santana, Lapa e Pirituba",
+   "nome": "Quinta (semana 1) · Pari, Canindé, Santana e Lapa",
    "volta_prevista": "17:25",
    "datas": [
     "2026-12-10",
@@ -96,40 +124,55 @@
    "paradas": [
     {
      "loja": "Issam",
+     "codparc": 28,
+     "representante": "Estevany",
+     "endereco": "Av. Vautier, 468, Pari, São Paulo - SP, 03032-000",
      "inicio": "10:00",
-     "fim": "10:40"
+     "fim": "10:45"
     },
     {
      "loja": "Campineira Utilidades (Pari)",
-     "inicio": "10:50",
-     "fim": "11:30"
+     "codparc": 824,
+     "representante": "Estevany",
+     "endereco": "Rua Araguaia, 588, Pari, São Paulo - SP, 03034-000",
+     "inicio": "10:55",
+     "fim": "11:40"
     },
     {
      "loja": "Lapapel (Lapa)",
-     "inicio": "12:05",
-     "fim": "12:45"
+     "codparc": 57558,
+     "representante": "Milton",
+     "endereco": "Rua Ulpiano, 12, Lapa, São Paulo - SP, 05050-020",
+     "inicio": "12:15",
+     "fim": "13:00"
     },
     {
      "loja": "🍽️ Almoço",
-     "inicio": "12:45",
-     "fim": "13:45"
-    },
-    {
-     "loja": "Kplace (Pirituba)",
-     "inicio": "14:10",
-     "fim": "14:50"
+     "inicio": "13:00",
+     "fim": "14:00"
     },
     {
      "loja": "Hay Artigos para Casa e Decoração",
-     "inicio": "15:35",
+     "codparc": 57737,
+     "representante": "Milton",
+     "endereco": "Rua Voluntarios da Patria, 2129, Santana, São Paulo - SP, 02011-500",
+     "inicio": "14:35",
+     "fim": "15:20"
+    },
+    {
+     "loja": "Atos Departamentos (Goya · Santana)",
+     "codparc": 200557,
+     "representante": "Carlinhos/Diego",
+     "endereco": "Avenida Cruzeiro do Sul, 3079, Canindé, São Paulo - SP, 02031-100",
+     "inicio": "15:30",
      "fim": "16:15"
     }
    ]
   },
   {
    "dia": "Terça semana 2",
-   "nome": "Terça (semana 2) · Zona Leste · Penha, Vila Formosa e Sapopemba",
-   "volta_prevista": "17:20",
+   "nome": "Terça (semana 2) · Zona Leste · Penha, Tatuapé, Água Rasa e Sapopemba",
+   "volta_prevista": "17:35",
    "datas": [
     "2026-12-15",
     "(29/12 férias)",
@@ -139,33 +182,48 @@
    "paradas": [
     {
      "loja": "Duquesa Magazine",
+     "codparc": 154363,
+     "representante": "Milton",
+     "endereco": "Rua Cristalia, 216 – Anexo C, Vila Guilhermina, São Paulo - SP, 03541-050",
      "inicio": "09:45",
      "fim": "10:35"
     },
     {
      "loja": "Zebeleia Laços",
+     "codparc": 90887,
+     "representante": "Milton",
+     "endereco": "Rua Paulino Rolim de Moura, Vila Salete, São Paulo - SP, 03616-050",
      "inicio": "10:50",
      "fim": "11:40"
     },
     {
-     "loja": "Mundo das Meninas",
-     "inicio": "11:50",
-     "fim": "12:40"
+     "loja": "Casa Oriente Utilidades (Tatuapé)",
+     "codparc": 4910,
+     "representante": "Mauro",
+     "endereco": "Rua Antônio de Barros, 400, Tatuapé, São Paulo - SP, 03089-000",
+     "inicio": "12:00",
+     "fim": "12:50"
     },
     {
      "loja": "🍽️ Almoço",
-     "inicio": "12:40",
-     "fim": "13:40"
+     "inicio": "12:50",
+     "fim": "13:50"
     },
     {
-     "loja": "Lojão de Utilidades Formosa",
+     "loja": "Preçolândia Loja 01 (Água Rasa)",
+     "codparc": 66955,
+     "representante": "Milton",
+     "endereco": "Avenida Alvaro Ramos, 2178, Água Rasa, São Paulo - SP, 03331-000",
      "inicio": "14:00",
      "fim": "14:50"
     },
     {
      "loja": "Magazine Eveline",
-     "inicio": "15:20",
-     "fim": "16:10"
+     "codparc": 53946,
+     "representante": "Carlinhos/Diego",
+     "endereco": "Avenida Sapopemba, 11.999, Jardim Adutora, São Paulo - SP, 03989-010",
+     "inicio": "15:35",
+     "fim": "16:25"
     }
    ]
   },
@@ -182,16 +240,25 @@
    "paradas": [
     {
      "loja": "Juju Bazar · Centro",
+     "codparc": 8693,
+     "representante": "Sebastião",
+     "endereco": "Rua Capitão Gabriel, 47, Centro, Guarulhos - SP, 07011-010",
      "inicio": "09:45",
      "fim": "10:45"
     },
     {
      "loja": "Perfumaria Azzumi (Goya)",
+     "codparc": 81793,
+     "representante": "Carlinhos/Diego",
+     "endereco": "Avenida Esperanca, 74, Centro, Guarulhos - SP, 07095-005",
      "inicio": "10:55",
      "fim": "11:55"
     },
     {
      "loja": "Casa e Vida (CND 27) Treze de Maio",
+     "codparc": 57086,
+     "representante": "Sebastião",
+     "endereco": "Rua Treze de Maio, 366, Vila Galvão, Guarulhos - SP, 07071-050",
      "inicio": "12:10",
      "fim": "13:10"
     },
@@ -202,11 +269,17 @@
     },
     {
      "loja": "Casa e Vida (CND 27) Vila Galvão",
+     "codparc": 115750,
+     "representante": "Sebastião",
+     "endereco": "Avenida Doutor Timoteo Penteado, 3461, Vila Harmonia, Guarulhos - SP, 07061-001",
      "inicio": "14:20",
      "fim": "15:20"
     },
     {
      "loja": "Casa e Vida (CND 27) Cocaia",
+     "codparc": 57205,
+     "representante": "Sebastião",
+     "endereco": "Avenida Brigadeiro Faria Lima, 3151, Cocaia, Guarulhos - SP, 07130-000",
      "inicio": "15:40",
      "fim": "16:40"
     }
@@ -214,8 +287,8 @@
   },
   {
    "dia": "Quinta semana 2",
-   "nome": "Quinta (semana 2) · Alto Tietê · Mogi, Suzano, Ferraz e Itaquá",
-   "volta_prevista": "17:20",
+   "nome": "Quinta (semana 2) · Alto Tietê · Mogi, Suzano e Ferraz",
+   "volta_prevista": "17:40",
    "datas": [
     "2026-12-17",
     "(31/12 férias)",
@@ -225,35 +298,57 @@
    "paradas": [
     {
      "loja": "Supermercados Alabarce (Mogi)",
+     "codparc": 61449,
+     "representante": "Milton",
+     "endereco": "Rua Mariana Najar, 601, Vila Nova Socorro, Mogi das Cruzes - SP, 08790-610",
      "inicio": "09:45",
-     "fim": "10:35"
+     "fim": "10:40"
     },
     {
      "loja": "Mima Perfumaria Goya (Mogi)",
-     "inicio": "10:55",
-     "fim": "11:45"
+     "codparc": 103735,
+     "representante": "Carlinhos/Diego",
+     "endereco": "Avenida Voluntario Fernando Pinheiro Franco, 291 – Anexo 315 e 287 Fundosmj Silvio Miranda 84, Centro, Mogi das Cruzes - SP, 08710-500",
+     "inicio": "11:00",
+     "fim": "11:55"
     },
     {
-     "loja": "Mima Perfumaria (Suzano)",
-     "inicio": "12:30",
-     "fim": "13:20"
+     "loja": "Nova Presentes e Bijuterias",
+     "codparc": 158820,
+     "representante": "Edson/Vitor",
+     "endereco": "Av. Voluntário Fernando Pinheiro Franco, 300, Centro, Mogi das Cruzes - SP, 08710-500",
+     "inicio": "12:05",
+     "fim": "13:00"
     },
     {
      "loja": "🍽️ Almoço",
-     "inicio": "13:20",
-     "fim": "14:20"
+     "inicio": "13:00",
+     "fim": "14:00"
+    },
+    {
+     "loja": "Mima Perfumaria (Suzano)",
+     "codparc": 134865,
+     "representante": "Carlinhos/Diego",
+     "endereco": "Rua General Francisco Glicério, 862, Centro, Suzano - SP, 08674-002",
+     "inicio": "14:45",
+     "fim": "15:40"
     },
     {
      "loja": "Nanci Messa Bazar (Ferraz de Vasconcelos)",
-     "inicio": "14:45",
-     "fim": "15:35"
-    },
-    {
-     "loja": "Mix Preços (Itaquaquecetuba)",
+     "codparc": 6719,
+     "representante": "Edson/Vitor",
+     "endereco": "Rua Brasil, 1463, Vila Romanópolis, Ferraz de Vasconcelos - SP, 08500-020",
      "inicio": "16:05",
-     "fim": "16:55"
+     "fim": "17:00"
     }
    ]
   }
+ ],
+ "fora_do_ciclo_07_12": [
+  "Kplace (Pirituba)",
+  "Perfumaria Goya Campo Limpo",
+  "Mundo das Meninas",
+  "Lojão de Utilidades Formosa",
+  "Mix Preços (Itaquaquecetuba)"
  ]
 }
