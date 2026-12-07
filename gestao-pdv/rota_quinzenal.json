@@ -1,561 +1,255 @@
 {
- "descricao": "Rota quinzenal de visitas PDV (Carla). Ciclo de 14 dias: Semana 1 Ter/Qua/Qui/Sex e Semana 2 Ter/Qua/Qui. Saida e volta em Aruja (8h45 / ~17h30), almoco 1h, max. 5 lojas/dia. Foco: grandes clientes de Carlinhos/Diego, Edson/Vitor e Milton + Juju, CND 27, Issam e Campineira. Atos Armarinhos as 10h na sexta (com o Diego).",
- "definido_em": "2026-12-07",
+ "descricao": "Rota quinzenal de visitas PDV (Carla). Ciclo de 14 dias, so terca a quinta (sexta fora). Saida de Aruja 8h45, volta ~17h30, almoco 1h, max. 5 lojas/dia. Grandes clientes de Carlinhos/Diego, Edson/Vitor e Milton + Juju, CND 27, Issam e Campineira. Atos Armarinhos as 10h (com o Diego) na terca da semana 1; no 1o ciclo fica na sexta 11/12. Ferias da Carla: 24/12 a 11/01.",
+ "atualizado_em": "2026-12-07",
  "dias": [
   {
-   "dia_do_ciclo": 1,
-   "nome": "Semana 1 · Terça · Zona Leste (Vila Matilde, Penha, São Miguel e Itaquera)",
-   "volta_prevista": "17:35",
+   "dia": "Terça semana 1",
+   "nome": "Terça (semana 1) · Zona Leste · Artur Alvim, Itaquera, São Miguel e Vila Matilde",
+   "volta_prevista": "17:25",
    "datas": [
-    {
-     "data": "2026-12-08",
-     "obs": ""
-    },
-    {
-     "data": "2026-12-22",
-     "obs": ""
-    },
-    {
-     "data": "2027-01-05",
-     "obs": ""
-    },
-    {
-     "data": "2027-01-19",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-02",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-16",
-     "obs": ""
-    }
+    "2026-12-08 (sem a Atos; Atos fica na sexta 11/12 às 10h)",
+    "2026-12-22",
+    "2027-01-19",
+    "2027-02-02"
    ],
    "paradas": [
     {
-     "loja": "Vinicius Kato Tatemoto",
-     "codparc": 168309,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Rua Manuel Lemes da Silva, Jardim das Oliveiras, São Paulo - SP, 08122-140",
-     "inicio": "09:45",
-     "fim": "10:35"
-    },
-    {
-     "loja": "Filhos do Rei Variedades",
-     "codparc": 2486,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Rua Sao Teodoro, 642, Vila Carmosina, São Paulo - SP, 08290-005",
-     "inicio": "11:20",
-     "fim": "12:10"
-    },
-    {
-     "loja": "🍽️ Almoço",
-     "codparc": null,
-     "representante": null,
-     "endereco": null,
-     "inicio": "12:10",
-     "fim": "13:10"
-    },
-    {
-     "loja": "Duquesa Magazine",
-     "codparc": 154363,
-     "representante": "Milton",
-     "endereco": "Rua Cristalia, 216 – Anexo C, Vila Guilhermina, São Paulo - SP, 03541-050",
-     "inicio": "13:40",
-     "fim": "14:30"
+     "loja": "Atos Armarinhos (Goya)",
+     "inicio": "10:00",
+     "fim": "10:50"
     },
     {
      "loja": "Lojão 2 Irmãos Vila Matilde",
-     "codparc": 7979,
-     "representante": "Edson/Vitor",
-     "endereco": "Rua Visconde do Uruguai, Vila Matilde, São Paulo - SP, 03518-010",
-     "inicio": "14:40",
-     "fim": "15:30"
+     "inicio": "11:10",
+     "fim": "12:00"
     },
     {
-     "loja": "Zebeleia Laços",
-     "codparc": 90887,
-     "representante": "Milton",
-     "endereco": "Rua Paulino Rolim de Moura, Vila Salete, São Paulo - SP, 03616-050",
-     "inicio": "15:45",
-     "fim": "16:35"
+     "loja": "🍽️ Almoço",
+     "inicio": "12:00",
+     "fim": "13:00"
+    },
+    {
+     "loja": "Filhos do Rei Variedades",
+     "inicio": "13:30",
+     "fim": "14:20"
+    },
+    {
+     "loja": "JL Itaquera (Lojão do Real)",
+     "inicio": "14:35",
+     "fim": "15:25"
+    },
+    {
+     "loja": "Vinicius Kato Tatemoto",
+     "inicio": "16:05",
+     "fim": "16:55"
     }
    ]
   },
   {
-   "dia_do_ciclo": 2,
-   "nome": "Semana 1 · Quarta · Zona Sul (Ipiranga, Santo Amaro e Campo Limpo)",
+   "dia": "Quarta semana 1",
+   "nome": "Quarta (semana 1) · Zona Sul · Ipiranga, Santo Amaro e Campo Limpo",
    "volta_prevista": "17:40",
    "datas": [
-    {
-     "data": "2026-12-09",
-     "obs": ""
-    },
-    {
-     "data": "2026-12-23",
-     "obs": ""
-    },
-    {
-     "data": "2027-01-06",
-     "obs": ""
-    },
-    {
-     "data": "2027-01-20",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-03",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-17",
-     "obs": ""
-    }
+    "2026-12-09",
+    "(23/12 trocado pelo dia C, por causa das férias)",
+    "2027-01-20",
+    "2027-02-03"
    ],
    "paradas": [
     {
      "loja": "Perfumaria Goya Ipiranga",
-     "codparc": 66186,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Rua Silva Bueno, 2039, Ipiranga, São Paulo - SP, 04208-052",
      "inicio": "10:05",
      "fim": "10:55"
     },
     {
      "loja": "Utilfácil Presentes (Santo Amaro)",
-     "codparc": 63758,
-     "representante": "Edson/Vitor",
-     "endereco": "Rua Barão de Duprat, 52, Santo Amaro, São Paulo - SP, 04743-060",
      "inicio": "11:45",
      "fim": "12:35"
     },
     {
      "loja": "🍽️ Almoço",
-     "codparc": null,
-     "representante": null,
-     "endereco": null,
      "inicio": "12:35",
      "fim": "13:35"
     },
     {
      "loja": "Sora Perfumaria (Goya · Santo Amaro)",
-     "codparc": 67767,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Rua Barão do Rio Branco, 278, Santo Amaro, São Paulo - SP, 04753-000",
      "inicio": "13:45",
      "fim": "14:35"
     },
     {
      "loja": "Perfumaria Goya Campo Limpo",
-     "codparc": 65208,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Estrada do Campo Limpo, 4369, Pirajussara, São Paulo - SP, 05787-000",
      "inicio": "15:00",
      "fim": "15:50"
     }
    ]
   },
   {
-   "dia_do_ciclo": 3,
-   "nome": "Semana 1 · Quinta · Pari, Santana e Vila Maria",
-   "volta_prevista": "17:30",
+   "dia": "Quinta semana 1",
+   "nome": "Quinta (semana 1) · Pari, Santana, Lapa e Pirituba",
+   "volta_prevista": "17:25",
    "datas": [
-    {
-     "data": "2026-12-10",
-     "obs": ""
-    },
-    {
-     "data": "2026-12-24",
-     "obs": "véspera de Natal"
-    },
-    {
-     "data": "2027-01-07",
-     "obs": ""
-    },
-    {
-     "data": "2027-01-21",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-04",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-18",
-     "obs": ""
-    }
+    "2026-12-10",
+    "2026-12-23 (no lugar do dia B)",
+    "2027-01-21",
+    "2027-02-04"
    ],
    "paradas": [
     {
-     "loja": "Santa Maria Variedades (Vila Maria)",
-     "codparc": 59074,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Avenida Guilherme Cotching, 1312, Vila Maria, São Paulo - SP, 02113-012",
-     "inicio": "09:50",
-     "fim": "10:45"
-    },
-    {
      "loja": "Issam",
-     "codparc": 28,
-     "representante": "Estevany",
-     "endereco": "Av. Vautier, 468, Pari, São Paulo - SP, 03032-000",
-     "inicio": "11:05",
-     "fim": "12:00"
-    },
-    {
-     "loja": "🍽️ Almoço",
-     "codparc": null,
-     "representante": null,
-     "endereco": null,
-     "inicio": "12:00",
-     "fim": "13:00"
+     "inicio": "10:00",
+     "fim": "10:40"
     },
     {
      "loja": "Campineira Utilidades (Pari)",
-     "codparc": 824,
-     "representante": "Estevany",
-     "endereco": "Rua Araguaia, 588, Pari, São Paulo - SP, 03034-000",
-     "inicio": "13:10",
-     "fim": "14:05"
-    },
-    {
-     "loja": "Hay Artigos para Casa e Decoração",
-     "codparc": 57737,
-     "representante": "Milton",
-     "endereco": "Rua Voluntarios da Patria, 2129, Santana, São Paulo - SP, 02011-500",
-     "inicio": "14:20",
-     "fim": "15:15"
-    },
-    {
-     "loja": "Nova Estrella",
-     "codparc": 62348,
-     "representante": "Edson/Vitor",
-     "endereco": "Rua Voluntários da Pátria, 1785, Santana, São Paulo - SP, 02011-300",
-     "inicio": "15:25",
-     "fim": "16:20"
-    }
-   ]
-  },
-  {
-   "dia_do_ciclo": 4,
-   "nome": "Semana 1 · Sexta · Artur Alvim, Vila Formosa, Penha e Sapopemba (Atos 10h com o Diego)",
-   "volta_prevista": "17:30",
-   "datas": [
-    {
-     "data": "2026-12-11",
-     "obs": ""
-    },
-    {
-     "data": "2026-12-25",
-     "obs": "Natal"
-    },
-    {
-     "data": "2027-01-08",
-     "obs": ""
-    },
-    {
-     "data": "2027-01-22",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-05",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-19",
-     "obs": ""
-    }
-   ],
-   "paradas": [
-    {
-     "loja": "Atos Armarinhos (Goya)",
-     "codparc": 117373,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Rua Dr Campos Moura, 238, Parque Artur Alvim, São Paulo - SP, 03568-010",
-     "inicio": "10:00",
-     "fim": "10:45"
-    },
-    {
-     "loja": "Mundo das Meninas",
-     "codparc": 102684,
-     "representante": "Milton",
-     "endereco": "Rua Paulino R. de Moura, 35, Vila Salete, São Paulo - SP, 03616-050",
-     "inicio": "11:10",
-     "fim": "11:55"
-    },
-    {
-     "loja": "Lojão de Utilidades Formosa",
-     "codparc": 154377,
-     "representante": "Edson/Vitor",
-     "endereco": "Praça Doutor Sampaio Vidal, 30, Vila Formosa, São Paulo - SP, 03356-060",
-     "inicio": "12:15",
-     "fim": "13:00"
-    },
-    {
-     "loja": "🍽️ Almoço",
-     "codparc": null,
-     "representante": null,
-     "endereco": null,
-     "inicio": "13:00",
-     "fim": "14:00"
-    },
-    {
-     "loja": "Magazine Eveline",
-     "codparc": 53946,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Avenida Sapopemba, 11.999, Jardim Adutora, São Paulo - SP, 03989-010",
-     "inicio": "14:30",
-     "fim": "15:15"
-    },
-    {
-     "loja": "JL Itaquera (Lojão do Real)",
-     "codparc": 62500,
-     "representante": "Edson/Vitor",
-     "endereco": "Rua Doutor Aureliano Barreiros, 62, Itaquera, São Paulo - SP, 08210-450",
-     "inicio": "16:00",
-     "fim": "16:45"
-    }
-   ]
-  },
-  {
-   "dia_do_ciclo": 5,
-   "nome": "Semana 2 · Terça · Zona Oeste (Lapa, Pompeia, Perdizes, Vila Leopoldina e Pirituba)",
-   "volta_prevista": "17:30",
-   "datas": [
-    {
-     "data": "2026-12-15",
-     "obs": ""
-    },
-    {
-     "data": "2026-12-29",
-     "obs": ""
-    },
-    {
-     "data": "2027-01-12",
-     "obs": ""
-    },
-    {
-     "data": "2027-01-26",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-09",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-23",
-     "obs": ""
-    }
-   ],
-   "paradas": [
-    {
-     "loja": "Preçolândia Loja 32 (Perdizes)",
-     "codparc": 66737,
-     "representante": "Milton",
-     "endereco": "Rua Sumaré, 1680, Perdizes, São Paulo - SP, 05016-110",
-     "inicio": "10:10",
-     "fim": "10:55"
-    },
-    {
-     "loja": "Mileh Louças (Pompeia)",
-     "codparc": 7508,
-     "representante": "Edson/Vitor",
-     "endereco": "Avenida Professor Alfonso Bovero, 1234, Pompeia, São Paulo - SP, 05019-010",
-     "inicio": "11:05",
-     "fim": "11:50"
+     "inicio": "10:50",
+     "fim": "11:30"
     },
     {
      "loja": "Lapapel (Lapa)",
-     "codparc": 57558,
-     "representante": "Milton",
-     "endereco": "Rua Ulpiano, 12, Lapa, São Paulo - SP, 05050-020",
      "inicio": "12:05",
-     "fim": "12:50"
+     "fim": "12:45"
     },
     {
      "loja": "🍽️ Almoço",
-     "codparc": null,
-     "representante": null,
-     "endereco": null,
-     "inicio": "12:50",
-     "fim": "13:50"
-    },
-    {
-     "loja": "Preçolândia Loja 05 (Vila Leopoldina)",
-     "codparc": 66756,
-     "representante": "Milton",
-     "endereco": "Rua Imperatriz Leopoldina, 1297, Vila Leopoldina, São Paulo - SP, 05305-012",
-     "inicio": "14:05",
-     "fim": "14:50"
+     "inicio": "12:45",
+     "fim": "13:45"
     },
     {
      "loja": "Kplace (Pirituba)",
-     "codparc": 168353,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Rua Manuel Pinheiro, 200, Vila Mangalot, São Paulo - SP, 05131-110",
-     "inicio": "15:10",
-     "fim": "15:55"
+     "inicio": "14:10",
+     "fim": "14:50"
+    },
+    {
+     "loja": "Hay Artigos para Casa e Decoração",
+     "inicio": "15:35",
+     "fim": "16:15"
     }
    ]
   },
   {
-   "dia_do_ciclo": 6,
-   "nome": "Semana 2 · Quarta · Guarulhos",
+   "dia": "Terça semana 2",
+   "nome": "Terça (semana 2) · Zona Leste · Penha, Vila Formosa e Sapopemba",
+   "volta_prevista": "17:20",
+   "datas": [
+    "2026-12-15",
+    "(29/12 férias)",
+    "2027-01-12",
+    "2027-01-26"
+   ],
+   "paradas": [
+    {
+     "loja": "Duquesa Magazine",
+     "inicio": "09:45",
+     "fim": "10:35"
+    },
+    {
+     "loja": "Zebeleia Laços",
+     "inicio": "10:50",
+     "fim": "11:40"
+    },
+    {
+     "loja": "Mundo das Meninas",
+     "inicio": "11:50",
+     "fim": "12:40"
+    },
+    {
+     "loja": "🍽️ Almoço",
+     "inicio": "12:40",
+     "fim": "13:40"
+    },
+    {
+     "loja": "Lojão de Utilidades Formosa",
+     "inicio": "14:00",
+     "fim": "14:50"
+    },
+    {
+     "loja": "Magazine Eveline",
+     "inicio": "15:20",
+     "fim": "16:10"
+    }
+   ]
+  },
+  {
+   "dia": "Quarta semana 2",
+   "nome": "Quarta (semana 2) · Guarulhos",
    "volta_prevista": "17:30",
    "datas": [
-    {
-     "data": "2026-12-16",
-     "obs": ""
-    },
-    {
-     "data": "2026-12-30",
-     "obs": ""
-    },
-    {
-     "data": "2027-01-13",
-     "obs": ""
-    },
-    {
-     "data": "2027-01-27",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-10",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-24",
-     "obs": ""
-    }
+    "2026-12-16",
+    "(30/12 férias)",
+    "2027-01-13",
+    "2027-01-27"
    ],
    "paradas": [
     {
      "loja": "Juju Bazar · Centro",
-     "codparc": 8693,
-     "representante": "Sebastião",
-     "endereco": "Rua Capitão Gabriel, 47, Centro, Guarulhos - SP, 07011-010",
      "inicio": "09:45",
      "fim": "10:45"
     },
     {
      "loja": "Perfumaria Azzumi (Goya)",
-     "codparc": 81793,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Avenida Esperanca, 74, Centro, Guarulhos - SP, 07095-005",
      "inicio": "10:55",
      "fim": "11:55"
     },
     {
      "loja": "Casa e Vida (CND 27) Treze de Maio",
-     "codparc": 57086,
-     "representante": "Sebastião",
-     "endereco": "Rua Treze de Maio, 366, Vila Galvão, Guarulhos - SP, 07071-050",
      "inicio": "12:10",
      "fim": "13:10"
     },
     {
      "loja": "🍽️ Almoço",
-     "codparc": null,
-     "representante": null,
-     "endereco": null,
      "inicio": "13:10",
      "fim": "14:10"
     },
     {
      "loja": "Casa e Vida (CND 27) Vila Galvão",
-     "codparc": 115750,
-     "representante": "Sebastião",
-     "endereco": "Avenida Doutor Timoteo Penteado, 3461, Vila Harmonia, Guarulhos - SP, 07061-001",
      "inicio": "14:20",
      "fim": "15:20"
     },
     {
      "loja": "Casa e Vida (CND 27) Cocaia",
-     "codparc": 57205,
-     "representante": "Sebastião",
-     "endereco": "Avenida Brigadeiro Faria Lima, 3151, Cocaia, Guarulhos - SP, 07130-000",
      "inicio": "15:40",
      "fim": "16:40"
     }
    ]
   },
   {
-   "dia_do_ciclo": 7,
-   "nome": "Semana 2 · Quinta · Alto Tietê (Mogi, Suzano, Ferraz e Itaquá)",
+   "dia": "Quinta semana 2",
+   "nome": "Quinta (semana 2) · Alto Tietê · Mogi, Suzano, Ferraz e Itaquá",
    "volta_prevista": "17:20",
    "datas": [
-    {
-     "data": "2026-12-17",
-     "obs": ""
-    },
-    {
-     "data": "2026-12-31",
-     "obs": "véspera de Ano Novo"
-    },
-    {
-     "data": "2027-01-14",
-     "obs": ""
-    },
-    {
-     "data": "2027-01-28",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-11",
-     "obs": ""
-    },
-    {
-     "data": "2027-02-25",
-     "obs": ""
-    }
+    "2026-12-17",
+    "(31/12 férias)",
+    "2027-01-14",
+    "2027-01-28"
    ],
    "paradas": [
     {
      "loja": "Supermercados Alabarce (Mogi)",
-     "codparc": 61449,
-     "representante": "Milton",
-     "endereco": "Rua Mariana Najar, 601, Vila Nova Socorro, Mogi das Cruzes - SP, 08790-610",
      "inicio": "09:45",
      "fim": "10:35"
     },
     {
      "loja": "Mima Perfumaria Goya (Mogi)",
-     "codparc": 103735,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Avenida Voluntario Fernando Pinheiro Franco, 291, Centro, Mogi das Cruzes - SP, 08710-500",
      "inicio": "10:55",
      "fim": "11:45"
     },
     {
      "loja": "Mima Perfumaria (Suzano)",
-     "codparc": 134865,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Rua General Francisco Glicério, 862, Centro, Suzano - SP, 08674-002",
      "inicio": "12:30",
      "fim": "13:20"
     },
     {
      "loja": "🍽️ Almoço",
-     "codparc": null,
-     "representante": null,
-     "endereco": null,
      "inicio": "13:20",
      "fim": "14:20"
     },
     {
      "loja": "Nanci Messa Bazar (Ferraz de Vasconcelos)",
-     "codparc": 6719,
-     "representante": "Edson/Vitor",
-     "endereco": "Rua Brasil, 1463, Vila Romanópolis, Ferraz de Vasconcelos - SP, 08500-020",
      "inicio": "14:45",
      "fim": "15:35"
     },
     {
      "loja": "Mix Preços (Itaquaquecetuba)",
-     "codparc": 163582,
-     "representante": "Edson/Vitor",
-     "endereco": "Estrada dos Índios, 875, Jardim Mossapyra, Itaquaquecetuba - SP, 08588-000",
      "inicio": "16:05",
      "fim": "16:55"
     }
