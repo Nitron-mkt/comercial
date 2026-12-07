@@ -482,8 +482,8 @@
   },
   {
    "dia_do_ciclo": 7,
-   "nome": "Semana 2 · Quinta · Alto Tietê (Mogi, Suzano e Itaquá)",
-   "volta_prevista": "17:35",
+   "nome": "Semana 2 · Quinta · Alto Tietê (Mogi, Suzano, Ferraz e Itaquá)",
+   "volta_prevista": "17:20",
    "datas": [
     {
      "data": "2026-12-17",
@@ -517,47 +517,47 @@
      "representante": "Milton",
      "endereco": "Rua Mariana Najar, 601, Vila Nova Socorro, Mogi das Cruzes - SP, 08790-610",
      "inicio": "09:45",
-     "fim": "10:40"
+     "fim": "10:35"
     },
     {
      "loja": "Mima Perfumaria Goya (Mogi)",
      "codparc": 103735,
      "representante": "Carlinhos/Diego",
-     "endereco": "Avenida Voluntario Fernando Pinheiro Franco, 291 – Anexo 315 e 287 Fundosmj Silvio Miranda 84, Centro, Mogi das Cruzes - SP, 08710-500",
-     "inicio": "11:00",
-     "fim": "11:55"
-    },
-    {
-     "loja": "Loja do Benefício Mogi",
-     "codparc": 222691,
-     "representante": "Edson/Vitor",
-     "endereco": "Avenida Voluntário Fernando Pinheiro Franco, 252, Centro, Mogi das Cruzes - SP, 08710-500",
-     "inicio": "12:05",
-     "fim": "13:00"
-    },
-    {
-     "loja": "🍽️ Almoço",
-     "codparc": null,
-     "representante": null,
-     "endereco": null,
-     "inicio": "13:00",
-     "fim": "14:00"
+     "endereco": "Avenida Voluntario Fernando Pinheiro Franco, 291, Centro, Mogi das Cruzes - SP, 08710-500",
+     "inicio": "10:55",
+     "fim": "11:45"
     },
     {
      "loja": "Mima Perfumaria (Suzano)",
      "codparc": 134865,
      "representante": "Carlinhos/Diego",
      "endereco": "Rua General Francisco Glicério, 862, Centro, Suzano - SP, 08674-002",
+     "inicio": "12:30",
+     "fim": "13:20"
+    },
+    {
+     "loja": "🍽️ Almoço",
+     "codparc": null,
+     "representante": null,
+     "endereco": null,
+     "inicio": "13:20",
+     "fim": "14:20"
+    },
+    {
+     "loja": "Nanci Messa Bazar (Ferraz de Vasconcelos)",
+     "codparc": 6719,
+     "representante": "Edson/Vitor",
+     "endereco": "Rua Brasil, 1463, Vila Romanópolis, Ferraz de Vasconcelos - SP, 08500-020",
      "inicio": "14:45",
-     "fim": "15:40"
+     "fim": "15:35"
     },
     {
      "loja": "Mix Preços (Itaquaquecetuba)",
      "codparc": 163582,
      "representante": "Edson/Vitor",
      "endereco": "Estrada dos Índios, 875, Jardim Mossapyra, Itaquaquecetuba - SP, 08588-000",
-     "inicio": "16:15",
-     "fim": "17:10"
+     "inicio": "16:05",
+     "fim": "16:55"
     }
    ]
   }
