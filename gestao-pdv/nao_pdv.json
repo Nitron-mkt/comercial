@@ -42,6 +42,12 @@
       "nome": "Nero Plasticos",
       "motivo": "Nao e loja, e deposito (informado pela Carla)",
       "informado_em": "2026-12-04"
+    },
+    {
+      "codparc": 32,
+      "nome": "Hiroshima Participacoes e Comercio",
+      "motivo": "Distribuidora, nao e PDV (Rua Ulisses Cruz, 761 e predio comercial)",
+      "informado_em": "2026-12-07"
     }
   ],
   "enderecos_corrigidos": [
