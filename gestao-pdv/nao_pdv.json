@@ -76,5 +76,13 @@
       "nao_usar": "Rua dos Prazeres, 163, Catumbi (galpao)",
       "informado_em": "2026-12-03"
     }
+  ],
+  "pdv_sem_visita": [
+    {
+      "codparc": 76652,
+      "nome": "Lojao 2 Irmaos Vila Guilhermina",
+      "motivo": "PDV muito pequeno e arrumado; nao precisa de acao nem relacionamento. Nao incluir em rotas.",
+      "informado_em": "2026-12-15"
+    }
   ]
 }
