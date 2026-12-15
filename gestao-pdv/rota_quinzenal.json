@@ -1,6 +1,6 @@
 {
  "descricao": "Rota quinzenal de visitas PDV (Carla). Ciclo de 14 dias, so terca a quinta (sexta fora). Saida de Aruja 8h45, sair da ultima loja ate 16h30, chegada em Aruja ate 17h30, almoco 1h, max. 5 lojas/dia. Grandes clientes de Carlinhos/Diego, Edson/Vitor e Milton + Juju, CND 27, Issam e Campineira. Atos Armarinhos na terca da semana 1; no 1o ciclo fica na sexta 11/12 as 10h com o Diego. Ferias da Carla: 24/12 a 11/01.",
- "atualizado_em": "2026-12-07",
+ "atualizado_em": "2026-12-15",
  "dias": [
   {
    "dia": "Terça semana 1",
@@ -174,8 +174,8 @@
   },
   {
    "dia": "Terça semana 2",
-   "nome": "Terça (semana 2) · Zona Leste · Penha, Tatuapé, Água Rasa e Sapopemba",
-   "volta_prevista": "17:10",
+   "nome": "Terça (semana 2) · Zona Leste · Tatuapé, Água Rasa e Sapopemba",
+   "volta_prevista": "15:05",
    "datas": [
     "2026-12-15",
     "(29/12 férias)",
@@ -184,52 +184,37 @@
    ],
    "paradas": [
     {
-     "loja": "Duquesa Magazine",
-     "codparc": 154363,
-     "representante": "Milton",
-     "endereco": "Rua Cristalia, 216 – Anexo C, Vila Guilhermina, São Paulo - SP, 03541-050",
-     "inicio": "09:45",
-     "fim": "10:30"
-    },
-    {
-     "loja": "Zebeleia Laços",
-     "codparc": 90887,
-     "representante": "Milton",
-     "endereco": "Rua Paulino Rolim de Moura, Vila Salete, São Paulo - SP, 03616-050",
-     "inicio": "10:45",
-     "fim": "11:30"
-    },
-    {
      "loja": "Casa Oriente Utilidades (Tatuapé)",
      "codparc": 4910,
      "representante": "Mauro",
      "endereco": "Rua Antônio de Barros, 400, Tatuapé, São Paulo - SP, 03089-000",
-     "inicio": "11:50",
-     "fim": "12:35"
+     "inicio": "09:45",
+     "fim": "10:30"
     },
     {
      "loja": "🍽️ Almoço",
-     "inicio": "12:35",
-     "fim": "13:35"
+     "inicio": "11:30",
+     "fim": "12:30"
     },
     {
      "loja": "Preçolândia Loja 01 (Água Rasa)",
      "codparc": 66955,
      "representante": "Milton",
      "endereco": "Avenida Alvaro Ramos, 2178, Água Rasa, São Paulo - SP, 03331-000",
-     "inicio": "13:45",
-     "fim": "14:30"
+     "inicio": "10:45",
+     "fim": "11:30"
     },
     {
      "loja": "Magazine Eveline",
      "codparc": 53946,
      "representante": "Carlinhos/Diego",
      "endereco": "Avenida Sapopemba, 11.999, Jardim Adutora, São Paulo - SP, 03989-010",
-     "inicio": "15:15",
-     "fim": "16:00"
+     "inicio": "13:10",
+     "fim": "13:55"
     }
    ],
-   "saida_ultima_loja": "16:00"
+   "saida_ultima_loja": "13:55",
+   "observacao": "15/12: Duquesa Magazine, Zebeleia Laços e Mundo das Meninas são e-commerce (informado pela Carla), não são PDV e saíram da rota. Dia com 2 vagas para novas lojas PDV."
   },
   {
    "dia": "Quarta semana 2",

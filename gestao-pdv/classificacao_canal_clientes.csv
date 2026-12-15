@@ -22,3 +22,6 @@ CODPARC;CLIENTE;TIPO_CANAL;CONFIRMADO_EM;FONTE;OBSERVACAO
 168300;EARG Store (Guarulhos);NAO PDV (casa);2026-12-01;Visita PDV (Carla);"No endereco so ha uma casa; nao e loja aberta ao publico; canal nao identificado"
 32;Hiroshima Participacoes e Comercio (Rua Ulisses Cruz, 761);DISTRIBUIDOR/DEPOSITO;2026-12-07;Visita PDV (Carla);"Distribuidora, nao e PDV (informado pela Carla); endereco e predio comercial"
 153605;Nero Plasticos (Rua Aprazivel, 60, Vila Nova Cachoeirinha);DISTRIBUIDOR/DEPOSITO;2026-12-04;Visita PDV (Carla);Nao e loja, e deposito
+154363;Duquesa Magazine (Rua Cristalia, 216 - Anexo C, Vila Guilhermina);E-COMMERCE;2026-12-15;Informado pela Carla;"Cliente do Milton que vende so pela internet; nao e PDV; nao incluir em rotas"
+90887;Zebeleia Lacos (Rua Paulino Rolim de Moura, Vila Salete);E-COMMERCE;2026-12-15;Informado pela Carla;"Cliente do Milton que vende so pela internet; nao e PDV; nao incluir em rotas"
+102684;Mundo das Meninas (Rua Paulino R. de Moura, 35, Vila Salete);E-COMMERCE;2026-12-15;Informado pela Carla;"Cliente do Milton que vende so pela internet; nao e PDV; nao incluir em rotas"

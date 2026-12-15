@@ -48,6 +48,24 @@
       "nome": "Hiroshima Participacoes e Comercio",
       "motivo": "Distribuidora, nao e PDV (Rua Ulisses Cruz, 761 e predio comercial)",
       "informado_em": "2026-12-07"
+    },
+    {
+      "codparc": 154363,
+      "nome": "Duquesa Magazine",
+      "motivo": "E-commerce, sem loja aberta ao publico (cliente do Milton; informado pela Carla)",
+      "informado_em": "2026-12-15"
+    },
+    {
+      "codparc": 90887,
+      "nome": "Zebeleia Lacos",
+      "motivo": "E-commerce, sem loja aberta ao publico (cliente do Milton; informado pela Carla)",
+      "informado_em": "2026-12-15"
+    },
+    {
+      "codparc": 102684,
+      "nome": "Mundo das Meninas",
+      "motivo": "E-commerce, sem loja aberta ao publico (cliente do Milton; informado pela Carla)",
+      "informado_em": "2026-12-15"
     }
   ],
   "enderecos_corrigidos": [
