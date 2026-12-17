@@ -278,7 +278,7 @@
   {
    "dia": "Quinta semana 2",
    "nome": "Quinta (semana 2) · Alto Tietê · Mogi, Suzano e Ferraz",
-   "volta_prevista": "16:50",
+   "volta_prevista": "15:40",
    "datas": [
     "2026-12-17",
     "(31/12 férias)",
@@ -322,17 +322,10 @@
      "endereco": "Rua General Francisco Glicério, 862, Centro, Suzano - SP, 08674-002",
      "inicio": "14:15",
      "fim": "15:00"
-    },
-    {
-     "loja": "Nanci Messa Bazar (Ferraz de Vasconcelos)",
-     "codparc": 6719,
-     "representante": "Edson/Vitor",
-     "endereco": "Rua Brasil, 1463, Vila Romanópolis, Ferraz de Vasconcelos - SP, 08500-020",
-     "inicio": "15:25",
-     "fim": "16:10"
     }
    ],
-   "saida_ultima_loja": "16:10"
+   "saida_ultima_loja": "15:00",
+   "observacao": "Nanci Messa Bazar (Ferraz) saiu da rota em 17/12: pouquíssimos produtos Nitron, ninguém atendeu e é muito longe."
   }
  ],
  "fora_do_ciclo_07_12": [
