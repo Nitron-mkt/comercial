@@ -8,7 +8,7 @@
    "volta_prevista": "17:20",
    "datas": [
     "2026-12-08 (sem a Atos: Mensore, Lojão VM, Filhos do Rei, JL Itaquera e Vinicius; Atos fica na sexta 11/12 às 10h)",
-    "2026-12-22",
+    "(22/12 cancelada: sem visitas até 18/01)",
     "2027-01-19",
     "2027-02-02"
    ],
@@ -179,7 +179,7 @@
    "datas": [
     "2026-12-15",
     "(29/12 férias)",
-    "2027-01-12",
+    "(12/01 cancelada: sem visitas até 18/01)",
     "2027-01-26"
    ],
    "paradas": [
@@ -223,7 +223,7 @@
    "datas": [
     "2026-12-16",
     "(30/12 férias)",
-    "2027-01-13",
+    "(13/01 cancelada: sem visitas até 18/01)",
     "2027-01-27"
    ],
    "paradas": [
@@ -282,7 +282,7 @@
    "datas": [
     "2026-12-17",
     "(31/12 férias)",
-    "2027-01-14",
+    "(14/01 cancelada: sem visitas até 18/01)",
     "2027-01-28"
    ],
    "paradas": [
@@ -386,5 +386,10 @@
     "fim": "16:25"
    }
   ]
+ },
+ "sem_visitas": {
+  "periodo": "2026-12-22 a 2027-01-18",
+  "informado_em": "2026-12-22",
+  "observacao": "Carla não faz visitas nesse período; volta a visitar em 19/01/2027."
  }
 }
