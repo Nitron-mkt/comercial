@@ -22,14 +22,6 @@
      "fim": "10:30"
     },
     {
-     "loja": "Vinicius Kato Tatemoto",
-     "codparc": 168309,
-     "representante": "Carlinhos/Diego",
-     "endereco": "Rua Manuel Lemes da Silva, 366, Jardim das Oliveiras, São Paulo - SP, 08122-140",
-     "inicio": "11:00",
-     "fim": "11:45"
-    },
-    {
      "loja": "Filhos do Rei Variedades",
      "codparc": 2486,
      "representante": "Carlinhos/Diego",
@@ -60,7 +52,8 @@
     }
    ],
    "obs": "Atos Armarinhos com hora livre nas próximas quinzenas (só 11/12 é fixo às 10h com o Diego).",
-   "saida_ultima_loja": "16:20"
+   "saida_ultima_loja": "16:20",
+   "observacao": "Vinicius Kato Tatemoto (168309) saiu da rota em 23/12: forte no e-commerce, não no PDV."
   },
   {
    "dia": "Quarta semana 1",

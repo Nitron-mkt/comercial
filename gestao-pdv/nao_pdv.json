@@ -66,6 +66,12 @@
       "nome": "Mundo das Meninas",
       "motivo": "E-commerce, sem loja aberta ao publico (cliente do Milton; informado pela Carla)",
       "informado_em": "2026-12-15"
+    },
+    {
+      "codparc": 168309,
+      "nome": "Vinicius Kato Tatemoto (Rua Manuel Lemes da Silva, 366)",
+      "motivo": "Forte no e-commerce, nao no PDV (informado pela Carla); nao incluir em rotas",
+      "informado_em": "2026-12-23"
     }
   ],
   "enderecos_corrigidos": [
