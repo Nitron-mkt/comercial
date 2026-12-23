@@ -22,6 +22,14 @@
      "fim": "10:30"
     },
     {
+     "loja": "Wu Zhengjie (Novidades Presentes)",
+     "codparc": 50984,
+     "representante": "Edson/Vitor",
+     "endereco": "Av. Marechal Tito, 4400, Jardim Fluminense (São Miguel), São Paulo - SP, 08115-000",
+     "inicio": "11:00",
+     "fim": "11:45"
+    },
+    {
      "loja": "Filhos do Rei Variedades",
      "codparc": 2486,
      "representante": "Carlinhos/Diego",
@@ -53,7 +61,7 @@
    ],
    "obs": "Atos Armarinhos com hora livre nas próximas quinzenas (só 11/12 é fixo às 10h com o Diego).",
    "saida_ultima_loja": "16:20",
-   "observacao": "Vinicius Kato Tatemoto (168309) saiu da rota em 23/12: forte no e-commerce, não no PDV."
+   "observacao": "Vinicius Kato Tatemoto (168309) saiu da rota em 23/12: forte no e-commerce, não no PDV. No lugar dele entrou a Wu Zhengjie (Novidades Presentes), cód. 50984."
   },
   {
    "dia": "Quarta semana 1",
