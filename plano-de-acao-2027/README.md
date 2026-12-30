@@ -9,6 +9,8 @@ Os dados não ficam neste arquivo. Coleções do banco do painel:
 |---|---|
 | `base/acoes` | Plano original, 184 ações. Só editores alteram |
 | `acoes/<id>` | Ação alterada ou criada; vale sobre a base. `decisao` = mês da reunião em que nasceu |
+| `base/verbas` | As 40 ações que precisam de verba, por grupo; `junto` = ação de realização coberta pela mesma verba |
+| `aprovacoes/<id>` | Verba aprovada ou recusada. Só editores gravam. O pedido fica em `acoes/<id>.orc` |
 | `responsaveis/<área>` | Nome e e-mail de quem responde |
 | `pessoas/<usuário>` | Áreas que a pessoa escolheu em "Minhas ações" |
 | `resultados/<id>` | Faturamento e indicadores: meta e realizado |
